@@ -1,0 +1,8 @@
+#1.one time or each project to start git
+git init
+#2.every time git add lagbe 
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/ShafiilSadat013/webGithubm3.git
+git push -u origin main
